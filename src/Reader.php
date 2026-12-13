@@ -25,7 +25,7 @@ class Reader implements ReaderInterface
     /**
      * @param ProviderInterface|null $provider
      */
-    public function __construct(ProviderInterface $provider = null)
+    public function __construct(?ProviderInterface $provider = null)
     {
         if (null !== $provider) {
             $this->addProvider($provider);
